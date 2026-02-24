@@ -1,0 +1,8 @@
+
+Tutorial básico de Git
+
+1. git init: inicializa repositorio
+2. git add . : agrega archivos
+3. git commit -m "mensaje": guarda cambios
+4. git push: sube cambios
+
